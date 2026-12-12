@@ -31,9 +31,10 @@ CareMetrics is a healthcare analytics project developed using Microsoft Power BI
 - Power BI Dashboard (.pbix)
 - Project screenshots
 - Supporting project files
-
 ## Author
 **Arun**
-
 ## Conclusion
 CareMetrics provides an interactive dashboard for understanding healthcare operations and supporting data-driven analysis.
+## CareMetrics Power BI Dashboard
+
+![Dashboard Screenshot](image.png)
